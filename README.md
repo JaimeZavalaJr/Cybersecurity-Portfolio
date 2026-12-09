@@ -7,4 +7,4 @@ I am a motivated, quick learner who's always been passionate about computers and
 Completed as part of the Google Cybersecurity Professional Certificate.
 Analyzed tcpdump logs and identified that DNS queries (UDP port 53) were failing, which prevented users from accessing the client website.
 
-[View Report](./Cybersecurity%20incident%20report%20network%20traffic%20analysis.docx)
+[View Report](./Cybersecurity%20Incident%20Report%20DNS%20Port%2053%20analysis/Cybersecurity%20incident%20report%20network%20traffic%20analysis.docx)
